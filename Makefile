@@ -10,8 +10,8 @@ PUSH ?= true
 PLATFORMS ?= amd64 arm64
 IS_DEV ?= true
 
-ifeq ($(IS_DEV), true)
-  REPO := $(REPO)-dev
+ifeq ($(IS_DEV),true)
+  REPO := $(REPO)/dev/machine-controller-manager-provider-stackit
 endif
 
 include ./hack/tools.mk
