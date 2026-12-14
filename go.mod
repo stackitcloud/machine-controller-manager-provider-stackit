@@ -3,7 +3,7 @@ module github.com/stackitcloud/machine-controller-manager-provider-stackit
 go 1.26.7
 
 require (
-	github.com/gardener/machine-controller-manager v0.63.1
+	github.com/gardener/machine-controller-manager v0.63.2
 	github.com/google/uuid v1.6.0
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
