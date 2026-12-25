@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/gardener/machine-controller-manager v0.63.2
 	github.com/google/uuid v1.6.0
-	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/ginkgo/v2 v2.40.1
 	github.com/onsi/gomega v1.47.2
 	github.com/prometheus/client_golang v1.24.1
 	github.com/prometheus/client_model v0.6.3
